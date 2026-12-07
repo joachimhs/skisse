@@ -1,0 +1,16 @@
+/* Copyright (C) 2026 Skaperiet — SPDX-License-Identifier: AGPL-3.0-only
+ * Optional default theme for @skaperiet/skisse.
+ * Hosts may omit this import and provide these CSS custom properties themselves.
+ */
+:root {
+	--skisse-primary: var(--primary-color, #2563eb);
+	--skisse-primary-light: var(--primary-light-bg, #eff6ff);
+	--skisse-card-bg: var(--card-bg, #ffffff);
+	--skisse-main-bg: var(--main-bg, #f8fafc);
+	--skisse-border: var(--border-color, #e2e8f0);
+	--skisse-text: var(--text-primary, #1e293b);
+	--skisse-text-muted: var(--text-secondary, #64748b);
+	--skisse-delete: var(--delete-color, #dc2626);
+	--skisse-radius: var(--border-radius, 6px);
+	--skisse-font: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
